@@ -1,0 +1,49 @@
+{
+    "name": "advanced-gundb-messaging-server",
+    "version": "2.0.0",
+    "description": "Advanced GunDB Messaging API Server with JWT Auth and End-to-End Encryption",
+    "main": "advanced-simple-server.js",
+    "scripts": {
+        "start": "node advanced-simple-server.js",
+        "dev": "nodemon advanced-simple-server.js",
+        "test": "node test-client.js",
+        "docker": "docker-compose up -d",
+        "docker:build": "docker build -t messaging-server .",
+        "deploy": "bash deploy.sh",
+        "build": "npm install"
+    },
+    "keywords": [
+        "gundb",
+        "messaging",
+        "api",
+        "jwt",
+        "encryption",
+        "real-time",
+        "quantum-crypto",
+        "aes",
+        "bcrypt",
+        "end-to-end-encryption",
+        "key-exchange"
+    ],
+    "author": "Your Name",
+    "license": "MIT",
+    "dependencies": {
+        "bcryptjs": "^2.4.3",
+        "gun": "^0.2020.1241",
+        "jsonwebtoken": "^9.0.2",
+        "uuid": "^9.0.1",
+        "crypto": "^1.0.1"
+    },
+    "devDependencies": {
+        "nodemon": "^3.0.1"
+    },
+    "engines": {
+        "node": ">=16.0.0",
+        "npm": ">=8.0.0"
+    },
+    "repository": {
+        "type": "git",
+        "url": "your-repository-url"
+    },
+    "homepage": "http://your-repository-url#readme"
+}
